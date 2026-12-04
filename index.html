@@ -19,14 +19,6 @@ const STUDIO = {
   company:  "Line Architecture Studio",
   tagline:  "Architecture · Interiors · Planning · Liaisoning",
 
-  services: [
-    { name: "Architecture",            detail: "" },
-    { name: "Interior Design",         detail: "" },
-    { name: "Planning",                detail: "" },
-    { name: "Liaisoning & Approvals",  detail: "" },
-    { name: "Design Consultation",     detail: "" },
-  ],
-
   phones: [
     { label: "Call the studio", number: "+919527865657", display: "+91 95278 65657" },
     // { label: "Studio", number: "+9120XXXXXXXX", display: "+91 20 XXXX XXXX" },
@@ -80,8 +72,6 @@ const STUDIO = {
   .name{font-family:"Bodoni Moda",serif;font-weight:400;font-size:27px;line-height:1.15;letter-spacing:.005em}
   .title{font-weight:500;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--oat);margin-top:10px}
   .tag{font-weight:400;font-size:clamp(8.5px,2.55vw,11px);color:var(--oat);letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
-  .svc{padding:13px 16px}
-  .num{flex:0 0 26px;font-family:"Bodoni Moda",serif;font-size:15px;color:var(--red)}
   .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0 20px;margin-top:-1px;
          background:linear-gradient(var(--walnut) 50%,var(--cream) 50%)}
   .quick a{background:var(--cream);border:1px solid var(--linen);border-radius:14px;padding:14px 4px 11px;
@@ -124,7 +114,6 @@ const STUDIO = {
 <main>
   <section id="s-connect"><h2>Connect</h2><div class="list" id="connect"></div></section>
   <section id="s-write"><h2>Write to us</h2><div class="list" id="write"></div></section>
-  <section id="s-services"><h2>Services</h2><div class="list" id="services"></div></section>
   <section id="s-visit"><h2>Visit the studio</h2><div class="list" id="visit"></div></section>
   <section id="s-explore"><h2>Explore</h2><div class="list" id="explore"></div></section>
   <button class="save" id="save"></button>
@@ -158,22 +147,21 @@ const S=STUDIO, $=id=>document.getElementById(id);
 const fill=(id,html)=>{ if(html) $(id).innerHTML=html; else $("s-"+id).classList.add("hide"); };
 
 $("tag").textContent=S.tagline||"";
-fill("services",(S.services||[]).filter(x=>x.name).map((x,i)=>`<div class="row svc"><span class="num">${String(i+1).padStart(2,"0")}</span><span class="txt"><div class="lbl">${x.name}</div>${x.detail?`<div class="sub">${x.detail}</div>`:""}</span></div>`).join(""));
 $("foot").textContent="© "+new Date().getFullYear()+" "+S.company;
 
 const p0=(S.phones||[]).find(p=>p.number), e0=(S.emails||[]).find(e=>e.address);
 const wa=S.whatsapp&&S.whatsapp.number?`https://wa.me/${S.whatsapp.number}?text=${encodeURIComponent(S.whatsapp.message||"")}`:"";
 let q="";
 if(p0) q+=`<a href="tel:${p0.number}">${svg("call")}Call</a>`;
-if(wa) q+=`<a href="${wa}" target="_blank" rel="noopener">${svg("whatsapp")}WhatsApp</a>`;
+if(wa) q+=`<a href="${wa}">${svg("whatsapp")}WhatsApp</a>`;
 if(e0) q+=`<a href="mailto:${e0.address}">${svg("mail")}Email</a>`;
 q+=`<a href="#" id="qsave">${svg("save")}Save</a>`;
 $("quick").innerHTML=q;
 
 fill("connect",
   (S.phones||[]).filter(p=>p.number).map(p=>row("call",p.display||p.number,p.label,"tel:"+p.number)).join("")+
-  (wa?row("whatsapp","WhatsApp","Chat with the studio",wa,1):"")+
-  (S.social||[]).filter(s=>s.url).map(s=>row(s.type,s.label,s.handle,s.url,1)).join(""));
+  (wa?row("whatsapp","WhatsApp","Chat with the studio",wa):"")+
+  (S.social||[]).filter(s=>s.url).map(s=>row(s.type,s.label,s.handle,s.url)).join(""));
 fill("write",(S.emails||[]).filter(e=>e.address).map(e=>row("mail",e.address,e.label,"mailto:"+e.address)).join(""));
 const o=S.office||{};
 fill("visit",(o.address?row("pin","Studio address",o.address,o.mapsUrl||("https://maps.google.com/?q="+encodeURIComponent(o.address)),1):"")+
