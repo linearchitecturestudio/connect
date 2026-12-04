@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Line Architecture Studio · Connect</title>
-<meta name="description" content="Satyajit Gopalrao Jadhav, Principal Architect, Line Architecture Studio. Call, WhatsApp, email, Instagram and website in one tap.">
+<meta name="description" content="Line Architecture Studio, Pune. Architecture, interiors, planning, liaisoning and consultation. Call, WhatsApp, email or Instagram in one tap.">
 <meta name="theme-color" content="#563C29">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,16 +13,22 @@
 /* =====================================================================
    EDIT YOUR DETAILS HERE  (this is the only part you need to change)
    - Leave a value as "" to hide that button. Add more items by copying a line.
-   - After editing, upload this file again. Every printed card updates.
+   - After editing, click Commit changes. Every printed card updates.
    ===================================================================== */
 const STUDIO = {
-  name:     "Satyajit Gopalrao Jadhav",
-  title:    "Principal Architect",
   company:  "Line Architecture Studio",
-  tagline:  "Architecture · Interiors",
+  tagline:  "Architecture · Interiors · Planning",
+
+  services: [
+    { name: "Architecture",            detail: "Residences, farmhouses, commercial and institutional buildings" },
+    { name: "Interior Design",         detail: "Homes, offices and retail, from concept to execution" },
+    { name: "Planning",                detail: "Master planning, layouts and land development" },
+    { name: "Liaisoning & Approvals",  detail: "Building permissions and statutory approvals" },
+    { name: "Design Consultation",     detail: "Site visits, feasibility and expert advice" },
+  ],
 
   phones: [
-    { label: "Mobile", number: "+919527865657", display: "+91 95278 65657" },
+    { label: "Call the studio", number: "+919527865657", display: "+91 95278 65657" },
     // { label: "Studio", number: "+9120XXXXXXXX", display: "+91 20 XXXX XXXX" },
   ],
   whatsapp: { number: "919527865657", message: "Hello Line Architecture Studio, I'd like to discuss a project." },
@@ -67,13 +73,15 @@ const STUDIO = {
   body{font-family:"Jost",system-ui,sans-serif;color:var(--espresso);background:var(--cream);
        min-height:100vh;-webkit-font-smoothing:antialiased;max-width:520px;margin:0 auto}
   a{color:inherit;text-decoration:none}
-  header{background:var(--walnut);color:var(--cream);padding:44px 28px 0;text-align:center;position:relative}
-  .logo{width:104px;height:auto;display:block;margin:0 auto}
+  header{background:var(--walnut);color:var(--cream);padding:30px 22px 0;text-align:center;position:relative;overflow:hidden}
+  .logo{width:250px;height:auto;display:block;margin:0 0 0 -4px;overflow:visible}
   .ground{height:1.5px;background:var(--cream);opacity:.9;margin:28px -28px 0}
-  .who{padding:26px 0 30px}
+  .who{padding:8px 0 30px 14px;text-align:left}
   .name{font-family:"Bodoni Moda",serif;font-weight:400;font-size:27px;line-height:1.15;letter-spacing:.005em}
   .title{font-weight:500;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--oat);margin-top:10px}
-  .tag{font-weight:300;font-size:13px;color:var(--linen);margin-top:8px;letter-spacing:.04em}
+  .tag{font-weight:400;font-size:12px;color:var(--oat);letter-spacing:.26em;text-transform:uppercase}
+  .svc{padding:13px 16px}
+  .num{flex:0 0 26px;font-family:"Bodoni Moda",serif;font-size:15px;color:var(--red)}
   .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0 20px;margin-top:-1px;
          background:linear-gradient(var(--walnut) 50%,var(--cream) 50%)}
   .quick a{background:var(--cream);border:1px solid var(--linen);border-radius:14px;padding:14px 4px 11px;
@@ -105,12 +113,9 @@ const STUDIO = {
 </head>
 <body>
 <header>
-  <svg class="logo" role="img" aria-label="Line Architecture Studio" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 369 645"><g id="Logo"><g transform="translate(44.5 44.5)"><path d="M46.5 300V93A93 93 0 0 1 232.5 93V300Z M74.4 104L91.4 110V264H74.4Z M104.4 124L121.4 130V264H104.4Z M134.4 144L151.4 150V264H134.4Z M65.1 264H213.9V268.2H65.1Z" fill="#F9EFE3" fill-rule="evenodd"/><circle cx="182.3" cy="192" r="15.8" fill="#A44A33"/><g transform="translate(0 360.9) scale(0.8)"><path transform="translate(0 100)" fill="#F9EFE3" d="M3.8 0V-2.6H15.9V-97.4H3.8V-100H42.7V-97.4H30.8V-2.6H49.3Q57 -2.6 61.9 -4.5Q66.7 -6.4 69.4 -10Q72.1 -13.5 73.3 -18.6Q74.4 -23.7 74.6 -30H77.3V0Z"/><path d="M96.5 8 L112.5 15 V100 H96.5 Z" fill="#F9EFE3"/><circle cx="104.5" cy="-7" r="8.5" fill="#A44A33"/><path transform="translate(132.5 100)" fill="#F9EFE3" d="M99.7 -100V-97.4H85.7V1.3H82.1L20.2 -97V-2.6H35.9V0H3.8V-2.6H17.5V-97.4H3.8V-100H36.3L83 -24.4V-97.4H67.7V-100Z"/><path transform="translate(252.5 100)" fill="#F9EFE3" d="M3.8 0V-2.6H15.9V-97.4H3.8V-100H76.5V-72.7H73.9Q73.6 -79.8 71.2 -85.4Q68.9 -91 64 -94.2Q59.1 -97.4 51.3 -97.4H30.8V-53H37.7Q41.5 -53 44.6 -54.5Q47.7 -55.9 49.6 -58.9Q51.5 -61.8 51.8 -66.3H54.4V-36.5H51.8Q51.5 -41 49.6 -44.1Q47.7 -47.2 44.6 -48.8Q41.5 -50.4 37.7 -50.4H30.8V-2.6H49.9Q59 -2.6 64.5 -5.9Q69.9 -9.3 72.4 -15.4Q74.9 -21.5 75.2 -30H77.8V0Z"/><path transform="translate(0 179.1)" fill="#F9EFE3" d="M19.6 -8.7 23.3 0H27.2L13.7 -30.5L0.2 0H4.2L7.9 -8.7ZM13.7 -22.5 18.2 -12H9.3Z M35.7 -29.1V0H39.3V-11.6H42.8L50.9 0H55.2L46.6 -12Q47.7 -12.2 48.7 -12.7Q50.9 -13.8 52.2 -15.7Q53.5 -17.7 53.5 -20.4Q53.5 -23.1 52.2 -25Q50.9 -27 48.7 -28Q46.4 -29.1 43.6 -29.1ZM39.3 -14.7V-26H43.6Q45.5 -26 46.9 -25.3Q48.4 -24.6 49.2 -23.4Q50 -22.1 50 -20.4Q50 -18.6 49.2 -17.3Q48.4 -16.1 46.9 -15.4Q45.5 -14.7 43.6 -14.7Z M66.1 -14.5Q66.1 -17.9 67.6 -20.5Q69.1 -23.1 71.5 -24.5Q74 -26 76.9 -26Q78.9 -26 80.7 -25.4Q82.4 -24.9 83.8 -23.9Q85.2 -22.9 86.2 -21.6V-26.3Q84.4 -27.9 82.2 -28.7Q80 -29.5 76.9 -29.5Q73.8 -29.5 71.2 -28.4Q68.5 -27.3 66.5 -25.3Q64.6 -23.3 63.4 -20.5Q62.3 -17.8 62.3 -14.5Q62.3 -11.3 63.4 -8.6Q64.6 -5.8 66.5 -3.8Q68.5 -1.8 71.2 -0.7Q73.8 0.4 76.9 0.4Q80 0.4 82.2 -0.4Q84.4 -1.2 86.2 -2.8V-7.4Q85.2 -6.1 83.8 -5.2Q82.4 -4.2 80.7 -3.7Q78.9 -3.1 76.9 -3.1Q74 -3.1 71.5 -4.6Q69.1 -6 67.6 -8.6Q66.1 -11.2 66.1 -14.5Z M116.9 -29.1V-17.4H100.9V-29.1H97.4V0H100.9V-14.1H116.9V0H120.5V-29.1Z M132.1 -29.1V0H135.6V-29.1Z M144.4 -25.8H151.8V0H155.4V-25.8H162.8V-29.1H144.4Z M171.6 -29.1V0H188.2V-3.3H175.1V-14.1H187.3V-17.4H175.1V-25.8H188.2V-29.1Z M201.5 -14.5Q201.5 -17.9 203 -20.5Q204.5 -23.1 207 -24.5Q209.4 -26 212.3 -26Q214.4 -26 216.1 -25.4Q217.8 -24.9 219.2 -23.9Q220.6 -22.9 221.6 -21.6V-26.3Q219.8 -27.9 217.6 -28.7Q215.5 -29.5 212.3 -29.5Q209.2 -29.5 206.6 -28.4Q204 -27.3 202 -25.3Q200 -23.3 198.9 -20.5Q197.7 -17.8 197.7 -14.5Q197.7 -11.3 198.9 -8.6Q200 -5.8 202 -3.8Q204 -1.8 206.6 -0.7Q209.2 0.4 212.3 0.4Q215.5 0.4 217.6 -0.4Q219.8 -1.2 221.6 -2.8V-7.4Q220.6 -6.1 219.2 -5.2Q217.8 -4.2 216.1 -3.7Q214.4 -3.1 212.3 -3.1Q209.4 -3.1 207 -4.6Q204.5 -6 203 -8.6Q201.5 -11.2 201.5 -14.5Z M229.9 -25.8H237.4V0H240.9V-25.8H248.4V-29.1H229.9Z M256.9 -29.1V-9.6Q256.9 -7.4 257.6 -5.6Q258.3 -3.7 259.6 -2.4Q260.9 -1.1 262.7 -0.3Q264.6 0.4 266.8 0.4Q269.1 0.4 270.9 -0.3Q272.7 -1.1 274 -2.4Q275.3 -3.7 276 -5.6Q276.7 -7.4 276.7 -9.6V-29.1H273.2V-9.6Q273.2 -6.6 271.6 -4.7Q269.9 -2.9 266.8 -2.9Q263.7 -2.9 262.1 -4.7Q260.5 -6.6 260.5 -9.6V-29.1Z M288.1 -29.1V0H291.7V-11.6H295.2L303.3 0H307.7L299 -12Q300.1 -12.2 301.1 -12.7Q303.3 -13.8 304.6 -15.7Q305.9 -17.7 305.9 -20.4Q305.9 -23.1 304.6 -25Q303.3 -27 301.1 -28Q298.8 -29.1 296 -29.1ZM291.7 -14.7V-26H296Q297.9 -26 299.3 -25.3Q300.8 -24.6 301.6 -23.4Q302.4 -22.1 302.4 -20.4Q302.4 -18.6 301.6 -17.3Q300.8 -16.1 299.3 -15.4Q297.9 -14.7 296 -14.7Z M316.4 -29.1V0H333V-3.3H319.9V-14.1H332.2V-17.4H319.9V-25.8H333V-29.1Z"/><path transform="translate(0 232.9)" fill="#F9EFE3" d="M4.4 -8.8 1.6 -6.9Q2.5 -5 4.1 -3.3Q5.6 -1.6 7.6 -0.6Q9.6 0.4 12 0.4Q13.7 0.4 15.3 -0.2Q16.9 -0.7 18.2 -1.8Q19.4 -2.9 20.2 -4.4Q20.9 -6 20.9 -7.9Q20.9 -9.9 20.2 -11.3Q19.5 -12.8 18.4 -13.8Q17.3 -14.8 16 -15.5Q14.7 -16.1 13.5 -16.5Q11 -17.4 9.5 -18.3Q8.1 -19.2 7.4 -20.2Q6.8 -21.2 6.8 -22.4Q6.8 -23.8 7.9 -25Q9 -26.1 11.3 -26.1Q13 -26.1 14.2 -25.5Q15.4 -24.8 16.2 -23.8Q17.1 -22.7 17.6 -21.6L20.6 -23.4Q19.9 -24.9 18.7 -26.3Q17.4 -27.7 15.7 -28.6Q13.9 -29.5 11.5 -29.5Q9.1 -29.5 7.2 -28.5Q5.3 -27.5 4.2 -25.8Q3.1 -24.1 3.1 -22Q3.1 -20 3.9 -18.6Q4.7 -17.2 5.9 -16.3Q7.1 -15.4 8.4 -14.8Q9.7 -14.2 10.8 -13.8Q12.5 -13.2 13.9 -12.5Q15.4 -11.8 16.3 -10.6Q17.2 -9.4 17.2 -7.5Q17.2 -5.5 15.8 -4.2Q14.4 -2.9 12.1 -2.9Q10.3 -2.9 9 -3.7Q7.6 -4.4 6.5 -5.7Q5.4 -7.1 4.4 -8.8Z M28.2 -25.8H35.6V0H39.2V-25.8H46.7V-29.1H28.2Z M55.2 -29.1V-9.6Q55.2 -7.4 55.9 -5.6Q56.5 -3.7 57.8 -2.4Q59.2 -1.1 61 -0.3Q62.8 0.4 65.1 0.4Q67.3 0.4 69.1 -0.3Q71 -1.1 72.3 -2.4Q73.6 -3.7 74.3 -5.6Q74.9 -7.4 74.9 -9.6V-29.1H71.4V-9.6Q71.4 -6.6 69.8 -4.7Q68.2 -2.9 65.1 -2.9Q61.9 -2.9 60.3 -4.7Q58.7 -6.6 58.7 -9.6V-29.1Z M86.4 -29.1V0H95.1Q99.3 0 102.6 -1.8Q105.9 -3.7 107.8 -6.9Q109.6 -10.2 109.6 -14.5Q109.6 -18.9 107.8 -22.2Q105.9 -25.4 102.6 -27.3Q99.3 -29.1 95.1 -29.1ZM89.9 -3.5V-25.5H95.1Q97.5 -25.5 99.6 -24.8Q101.6 -24 103.1 -22.6Q104.5 -21.1 105.3 -19.1Q106.1 -17.1 106.1 -14.5Q106.1 -12 105.3 -10Q104.5 -7.9 103.1 -6.5Q101.6 -5.1 99.6 -4.3Q97.5 -3.5 95.1 -3.5Z M119.6 -29.1V0H123.1V-29.1Z M136.8 -14.5Q136.8 -17.8 138.3 -20.4Q139.7 -23 142.2 -24.5Q144.7 -26 147.8 -26Q151 -26 153.5 -24.5Q156 -23 157.4 -20.4Q158.9 -17.8 158.9 -14.5Q158.9 -11.3 157.4 -8.7Q156 -6.1 153.5 -4.6Q151 -3.1 147.8 -3.1Q144.7 -3.1 142.2 -4.6Q139.7 -6.1 138.3 -8.7Q136.8 -11.3 136.8 -14.5ZM133.1 -14.5Q133.1 -11.4 134.2 -8.6Q135.3 -5.9 137.3 -3.9Q139.3 -1.9 142 -0.7Q144.7 0.4 147.8 0.4Q151 0.4 153.7 -0.7Q156.4 -1.9 158.4 -3.9Q160.4 -5.9 161.5 -8.6Q162.6 -11.4 162.6 -14.5Q162.6 -17.7 161.5 -20.5Q160.4 -23.2 158.4 -25.2Q156.4 -27.2 153.7 -28.4Q151 -29.5 147.8 -29.5Q144.7 -29.5 142 -28.4Q139.3 -27.2 137.3 -25.2Q135.3 -23.2 134.2 -20.5Q133.1 -17.7 133.1 -14.5Z"/></g><rect x="150.9" y="542.2" width="128.1" height="4.2" fill="#F9EFE3"/></g></g></svg>
-  <div class="ground"></div>
+  <svg class="logo" role="img" aria-label="Line Architecture Studio" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 605.5 383.5"><g id="Logo"><g transform="translate(41.8 41.8)"><path d="M0 300V93A93 93 0 0 1 186 93V300Z M27.9 104L44.9 110V264H27.9Z M57.9 124L74.9 130V264H57.9Z M87.9 144L104.9 150V264H87.9Z M18.6 264H167.4V268.2H18.6Z" fill="#F9EFE3" fill-rule="evenodd"/><circle cx="135.8" cy="192" r="15.8" fill="#A44A33"/><g transform="translate(237 79.1) scale(0.8)"><path transform="translate(0 100)" fill="#F9EFE3" d="M3.8 0V-2.6H15.9V-97.4H3.8V-100H42.7V-97.4H30.8V-2.6H49.3Q57 -2.6 61.9 -4.5Q66.7 -6.4 69.4 -10Q72.1 -13.5 73.3 -18.6Q74.4 -23.7 74.6 -30H77.3V0Z"/><path d="M96.5 8 L112.5 15 V100 H96.5 Z" fill="#F9EFE3"/><circle cx="104.5" cy="-7" r="8.5" fill="#A44A33"/><path transform="translate(132.5 100)" fill="#F9EFE3" d="M99.7 -100V-97.4H85.7V1.3H82.1L20.2 -97V-2.6H35.9V0H3.8V-2.6H17.5V-97.4H3.8V-100H36.3L83 -24.4V-97.4H67.7V-100Z"/><path transform="translate(252.5 100)" fill="#F9EFE3" d="M3.8 0V-2.6H15.9V-97.4H3.8V-100H76.5V-72.7H73.9Q73.6 -79.8 71.2 -85.4Q68.9 -91 64 -94.2Q59.1 -97.4 51.3 -97.4H30.8V-53H37.7Q41.5 -53 44.6 -54.5Q47.7 -55.9 49.6 -58.9Q51.5 -61.8 51.8 -66.3H54.4V-36.5H51.8Q51.5 -41 49.6 -44.1Q47.7 -47.2 44.6 -48.8Q41.5 -50.4 37.7 -50.4H30.8V-2.6H49.9Q59 -2.6 64.5 -5.9Q69.9 -9.3 72.4 -15.4Q74.9 -21.5 75.2 -30H77.8V0Z"/><path transform="translate(0 179.1)" fill="#F9EFE3" d="M19.6 -8.7 23.3 0H27.2L13.7 -30.5L0.2 0H4.2L7.9 -8.7ZM13.7 -22.5 18.2 -12H9.3Z M35.7 -29.1V0H39.3V-11.6H42.8L50.9 0H55.2L46.6 -12Q47.7 -12.2 48.7 -12.7Q50.9 -13.8 52.2 -15.7Q53.5 -17.7 53.5 -20.4Q53.5 -23.1 52.2 -25Q50.9 -27 48.7 -28Q46.4 -29.1 43.6 -29.1ZM39.3 -14.7V-26H43.6Q45.5 -26 46.9 -25.3Q48.4 -24.6 49.2 -23.4Q50 -22.1 50 -20.4Q50 -18.6 49.2 -17.3Q48.4 -16.1 46.9 -15.4Q45.5 -14.7 43.6 -14.7Z M66.1 -14.5Q66.1 -17.9 67.6 -20.5Q69.1 -23.1 71.5 -24.5Q74 -26 76.9 -26Q78.9 -26 80.7 -25.4Q82.4 -24.9 83.8 -23.9Q85.2 -22.9 86.2 -21.6V-26.3Q84.4 -27.9 82.2 -28.7Q80 -29.5 76.9 -29.5Q73.8 -29.5 71.2 -28.4Q68.5 -27.3 66.5 -25.3Q64.6 -23.3 63.4 -20.5Q62.3 -17.8 62.3 -14.5Q62.3 -11.3 63.4 -8.6Q64.6 -5.8 66.5 -3.8Q68.5 -1.8 71.2 -0.7Q73.8 0.4 76.9 0.4Q80 0.4 82.2 -0.4Q84.4 -1.2 86.2 -2.8V-7.4Q85.2 -6.1 83.8 -5.2Q82.4 -4.2 80.7 -3.7Q78.9 -3.1 76.9 -3.1Q74 -3.1 71.5 -4.6Q69.1 -6 67.6 -8.6Q66.1 -11.2 66.1 -14.5Z M116.9 -29.1V-17.4H100.9V-29.1H97.4V0H100.9V-14.1H116.9V0H120.5V-29.1Z M132.1 -29.1V0H135.6V-29.1Z M144.4 -25.8H151.8V0H155.4V-25.8H162.8V-29.1H144.4Z M171.6 -29.1V0H188.2V-3.3H175.1V-14.1H187.3V-17.4H175.1V-25.8H188.2V-29.1Z M201.5 -14.5Q201.5 -17.9 203 -20.5Q204.5 -23.1 207 -24.5Q209.4 -26 212.3 -26Q214.4 -26 216.1 -25.4Q217.8 -24.9 219.2 -23.9Q220.6 -22.9 221.6 -21.6V-26.3Q219.8 -27.9 217.6 -28.7Q215.5 -29.5 212.3 -29.5Q209.2 -29.5 206.6 -28.4Q204 -27.3 202 -25.3Q200 -23.3 198.9 -20.5Q197.7 -17.8 197.7 -14.5Q197.7 -11.3 198.9 -8.6Q200 -5.8 202 -3.8Q204 -1.8 206.6 -0.7Q209.2 0.4 212.3 0.4Q215.5 0.4 217.6 -0.4Q219.8 -1.2 221.6 -2.8V-7.4Q220.6 -6.1 219.2 -5.2Q217.8 -4.2 216.1 -3.7Q214.4 -3.1 212.3 -3.1Q209.4 -3.1 207 -4.6Q204.5 -6 203 -8.6Q201.5 -11.2 201.5 -14.5Z M229.9 -25.8H237.4V0H240.9V-25.8H248.4V-29.1H229.9Z M256.9 -29.1V-9.6Q256.9 -7.4 257.6 -5.6Q258.3 -3.7 259.6 -2.4Q260.9 -1.1 262.7 -0.3Q264.6 0.4 266.8 0.4Q269.1 0.4 270.9 -0.3Q272.7 -1.1 274 -2.4Q275.3 -3.7 276 -5.6Q276.7 -7.4 276.7 -9.6V-29.1H273.2V-9.6Q273.2 -6.6 271.6 -4.7Q269.9 -2.9 266.8 -2.9Q263.7 -2.9 262.1 -4.7Q260.5 -6.6 260.5 -9.6V-29.1Z M288.1 -29.1V0H291.7V-11.6H295.2L303.3 0H307.7L299 -12Q300.1 -12.2 301.1 -12.7Q303.3 -13.8 304.6 -15.7Q305.9 -17.7 305.9 -20.4Q305.9 -23.1 304.6 -25Q303.3 -27 301.1 -28Q298.8 -29.1 296 -29.1ZM291.7 -14.7V-26H296Q297.9 -26 299.3 -25.3Q300.8 -24.6 301.6 -23.4Q302.4 -22.1 302.4 -20.4Q302.4 -18.6 301.6 -17.3Q300.8 -16.1 299.3 -15.4Q297.9 -14.7 296 -14.7Z M316.4 -29.1V0H333V-3.3H319.9V-14.1H332.2V-17.4H319.9V-25.8H333V-29.1Z"/><path transform="translate(0 232.9)" fill="#F9EFE3" d="M4.4 -8.8 1.6 -6.9Q2.5 -5 4.1 -3.3Q5.6 -1.6 7.6 -0.6Q9.6 0.4 12 0.4Q13.7 0.4 15.3 -0.2Q16.9 -0.7 18.2 -1.8Q19.4 -2.9 20.2 -4.4Q20.9 -6 20.9 -7.9Q20.9 -9.9 20.2 -11.3Q19.5 -12.8 18.4 -13.8Q17.3 -14.8 16 -15.5Q14.7 -16.1 13.5 -16.5Q11 -17.4 9.5 -18.3Q8.1 -19.2 7.4 -20.2Q6.8 -21.2 6.8 -22.4Q6.8 -23.8 7.9 -25Q9 -26.1 11.3 -26.1Q13 -26.1 14.2 -25.5Q15.4 -24.8 16.2 -23.8Q17.1 -22.7 17.6 -21.6L20.6 -23.4Q19.9 -24.9 18.7 -26.3Q17.4 -27.7 15.7 -28.6Q13.9 -29.5 11.5 -29.5Q9.1 -29.5 7.2 -28.5Q5.3 -27.5 4.2 -25.8Q3.1 -24.1 3.1 -22Q3.1 -20 3.9 -18.6Q4.7 -17.2 5.9 -16.3Q7.1 -15.4 8.4 -14.8Q9.7 -14.2 10.8 -13.8Q12.5 -13.2 13.9 -12.5Q15.4 -11.8 16.3 -10.6Q17.2 -9.4 17.2 -7.5Q17.2 -5.5 15.8 -4.2Q14.4 -2.9 12.1 -2.9Q10.3 -2.9 9 -3.7Q7.6 -4.4 6.5 -5.7Q5.4 -7.1 4.4 -8.8Z M28.2 -25.8H35.6V0H39.2V-25.8H46.7V-29.1H28.2Z M55.2 -29.1V-9.6Q55.2 -7.4 55.9 -5.6Q56.5 -3.7 57.8 -2.4Q59.2 -1.1 61 -0.3Q62.8 0.4 65.1 0.4Q67.3 0.4 69.1 -0.3Q71 -1.1 72.3 -2.4Q73.6 -3.7 74.3 -5.6Q74.9 -7.4 74.9 -9.6V-29.1H71.4V-9.6Q71.4 -6.6 69.8 -4.7Q68.2 -2.9 65.1 -2.9Q61.9 -2.9 60.3 -4.7Q58.7 -6.6 58.7 -9.6V-29.1Z M86.4 -29.1V0H95.1Q99.3 0 102.6 -1.8Q105.9 -3.7 107.8 -6.9Q109.6 -10.2 109.6 -14.5Q109.6 -18.9 107.8 -22.2Q105.9 -25.4 102.6 -27.3Q99.3 -29.1 95.1 -29.1ZM89.9 -3.5V-25.5H95.1Q97.5 -25.5 99.6 -24.8Q101.6 -24 103.1 -22.6Q104.5 -21.1 105.3 -19.1Q106.1 -17.1 106.1 -14.5Q106.1 -12 105.3 -10Q104.5 -7.9 103.1 -6.5Q101.6 -5.1 99.6 -4.3Q97.5 -3.5 95.1 -3.5Z M119.6 -29.1V0H123.1V-29.1Z M136.8 -14.5Q136.8 -17.8 138.3 -20.4Q139.7 -23 142.2 -24.5Q144.7 -26 147.8 -26Q151 -26 153.5 -24.5Q156 -23 157.4 -20.4Q158.9 -17.8 158.9 -14.5Q158.9 -11.3 157.4 -8.7Q156 -6.1 153.5 -4.6Q151 -3.1 147.8 -3.1Q144.7 -3.1 142.2 -4.6Q139.7 -6.1 138.3 -8.7Q136.8 -11.3 136.8 -14.5ZM133.1 -14.5Q133.1 -11.4 134.2 -8.6Q135.3 -5.9 137.3 -3.9Q139.3 -1.9 142 -0.7Q144.7 0.4 147.8 0.4Q151 0.4 153.7 -0.7Q156.4 -1.9 158.4 -3.9Q160.4 -5.9 161.5 -8.6Q162.6 -11.4 162.6 -14.5Q162.6 -17.7 161.5 -20.5Q160.4 -23.2 158.4 -25.2Q156.4 -27.2 153.7 -28.4Q151 -29.5 147.8 -29.5Q144.7 -29.5 142 -28.4Q139.3 -27.2 137.3 -25.2Q135.3 -23.2 134.2 -20.5Q133.1 -17.7 133.1 -14.5Z"/></g><rect x="390.9" y="264" width="4000" height="4.2" fill="#F9EFE3"/></g></g></svg>
   <div class="who">
-    <h1 class="name" id="name"></h1>
-    <div class="title" id="title"></div>
-    <div class="tag" id="tag"></div>
+    <h1 class="tag" id="tag"></h1>
   </div>
 </header>
 
@@ -119,6 +124,7 @@ const STUDIO = {
 <main>
   <section id="s-connect"><h2>Connect</h2><div class="list" id="connect"></div></section>
   <section id="s-write"><h2>Write to us</h2><div class="list" id="write"></div></section>
+  <section id="s-services"><h2>Services</h2><div class="list" id="services"></div></section>
   <section id="s-visit"><h2>Visit the studio</h2><div class="list" id="visit"></div></section>
   <section id="s-explore"><h2>Explore</h2><div class="list" id="explore"></div></section>
   <button class="save" id="save"></button>
@@ -151,7 +157,8 @@ const row=(icon,label,sub,href,ext)=>`<a class="row" href="${href}"${ext?' targe
 const S=STUDIO, $=id=>document.getElementById(id);
 const fill=(id,html)=>{ if(html) $(id).innerHTML=html; else $("s-"+id).classList.add("hide"); };
 
-$("name").textContent=S.name; $("title").textContent=S.title; $("tag").textContent=S.tagline||"";
+$("tag").textContent=S.tagline||"";
+fill("services",(S.services||[]).filter(x=>x.name).map((x,i)=>`<div class="row svc"><span class="num">${String(i+1).padStart(2,"0")}</span><span class="txt"><div class="lbl">${x.name}</div>${x.detail?`<div class="sub">${x.detail}</div>`:""}</span></div>`).join(""));
 $("foot").textContent="© "+new Date().getFullYear()+" "+S.company;
 
 const p0=(S.phones||[]).find(p=>p.number), e0=(S.emails||[]).find(e=>e.address);
@@ -177,8 +184,7 @@ fill("explore",(S.website&&S.website.url?row("web",S.website.label||"Website",S.
 /* Save contact: builds a vCard from the details above */
 function vcard(){
   const esc=v=>String(v).replace(/([,;\\])/g,"\\$1");
-  const parts=S.name.split(" "), last=parts.pop();
-  let v=["BEGIN:VCARD","VERSION:3.0",`N:${esc(last)};${esc(parts.join(" "))};;;`,`FN:${esc(S.name)}`,`ORG:${esc(S.company)}`,`TITLE:${esc(S.title)}`];
+  let v=["BEGIN:VCARD","VERSION:3.0",`N:${esc(S.company)};;;;`,`FN:${esc(S.company)}`,`ORG:${esc(S.company)}`,"X-ABShowAs:COMPANY"];
   (S.phones||[]).filter(p=>p.number).forEach(p=>v.push(`TEL;TYPE=${/mob/i.test(p.label)?"CELL":"WORK"},VOICE:${p.number}`));
   (S.emails||[]).filter(e=>e.address).forEach(e=>v.push(`EMAIL;TYPE=WORK,INTERNET:${e.address}`));
   if(S.website&&S.website.url) v.push(`URL:${S.website.url}`);
@@ -191,7 +197,7 @@ function saveContact(ev){
   ev.preventDefault();
   const blob=new Blob([vcard()],{type:"text/vcard;charset=utf-8"});
   const a=document.createElement("a"); a.href=URL.createObjectURL(blob);
-  a.download=S.name.replace(/\s+/g,"-")+".vcf"; document.body.appendChild(a); a.click();
+  a.download=S.company.replace(/\s+/g,"-")+".vcf"; document.body.appendChild(a); a.click();
   setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},800);
 }
 $("save").innerHTML=svg("save")+"Save contact"; $("save").onclick=saveContact; $("qsave").onclick=saveContact;
